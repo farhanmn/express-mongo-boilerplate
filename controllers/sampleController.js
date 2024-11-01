@@ -1,10 +1,6 @@
-// import moment from 'moment'
 import { StatusCodes as SC } from 'http-status-codes'
 
-// import { hash } from '#helper/crypto.js'
-// import { create_token, verify } from '#helper/user.js'
 import defaultResponse from '#helper/response.js'
-// import { errorValue, validateParams } from '#helper/validate.js'
 import { errorFormat } from '#helper/format.js'
 
 import sampleServices from '#services/sampleServices.js'

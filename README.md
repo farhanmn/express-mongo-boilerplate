@@ -52,6 +52,7 @@ To run this project, you will need to add the following environment variables to
 `NODE_ENV`
 
 `MONGODB_URL`
+`DB_NAME`
 
 `JWT_SECRET`
 `JWT_REFRESH_SECRET`
@@ -75,6 +76,9 @@ To run this project, you will need to add the following environment variables to
 - `yarn dev` - Runs the application in development mode with automatic restarts using `nodemon`
 - `yarn test` - Run the test
 - `yarn lint` - Run linter
+- `yarn migrate:create [collection_name]` - To create migration
+- `yarn migrate:up` - Run migration
+- `yarn migrate:down` - Rollback migration
 
 ## Authors
 

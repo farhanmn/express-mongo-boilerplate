@@ -32,7 +32,7 @@ const config = {
   useFileHash: false,
 
   // Don't change this, unless you know what you're doing
-  moduleSystem: 'commonjs',
+  moduleSystem: 'esm',
 }
 
 export default config

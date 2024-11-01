@@ -67,8 +67,9 @@ To run this project, you will need to add the following environment variables to
 - [morgan](https://github.com/expressjs/morgan) - HTTP request logger middleware for node.js
 - [chalk](https://github.com/chalk/chalk#readme) - Terminal string styling done right
 - [mongoose](https://mongoosejs.com/) - Elegant MongoDB object modeling for Node.js
-- [Jest](https://jestjs.io) - A delightful JavaScript Testing Framework with a focus on simplicity.
-- [ESLint](https://eslint.org/) - ESLint statically analyzes your code to quickly find problems. It is built into most text editors and you can run ESLint as part of your continuous integration pipeline.
+- [Jest](https://jestjs.io) - A delightful JavaScript Testing Framework with a focus on simplicity
+- [ESLint](https://eslint.org/) - ESLint statically analyzes your code to quickly find problems. It is built into most text editors and you can run ESLint as part of your continuous integration pipeline
+- [migrate-mongo](https://github.com/seppevs/migrate-mongo) - A database migration tool for MongoDB in Node
 
 ## Script
 

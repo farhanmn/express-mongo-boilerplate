@@ -1,6 +1,6 @@
 import { StatusCodes as SC } from 'http-status-codes'
 
-import defaultResponse from '#helper/response.js'
+import response from '#helper/response.js'
 import { errorFormat } from '#helper/format.js'
 
 import sampleServices from '#services/sampleServices.js'
@@ -8,12 +8,12 @@ import sampleServices from '#services/sampleServices.js'
 const getAll = async (req, res) => {
   try {
     const getAll = await sampleServices.getAll()
-    return res.status(SC.OK).json(defaultResponse.renderData(getAll))
+    return res.status(SC.OK).json(response.show(getAll))
   } catch (e) {
     console.log(e)
     const { stCode, message } = errorFormat(e)
     return res.status(stCode).json(
-      defaultResponse.renderError({
+      response.error({
         message,
       })
     )
@@ -23,12 +23,12 @@ const getAll = async (req, res) => {
 const getUsers = async (req, res) => {
   try {
     const getAll = await sampleServices.getUsers()
-    return res.status(SC.OK).json(defaultResponse.renderData(getAll))
+    return res.status(SC.OK).json(response.show(getAll))
   } catch (e) {
     console.log(e)
     const { stCode, message } = errorFormat(e)
     return res.status(stCode).json(
-      defaultResponse.renderError({
+      response.error({
         message,
       })
     )
@@ -38,12 +38,12 @@ const getUsers = async (req, res) => {
 const createUser = async (req, res) => {
   try {
     const createUser = await sampleServices.createUser(req.body)
-    return res.status(SC.OK).json(defaultResponse.renderCreatedData(createUser))
+    return res.status(SC.CREATED).json(response.created(createUser))
   } catch (e) {
     console.log(e)
     const { stCode, message } = errorFormat(e)
     return res.status(stCode).json(
-      defaultResponse.renderError({
+      response.error({
         message,
       })
     )

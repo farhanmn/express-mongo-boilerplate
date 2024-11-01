@@ -1,23 +1,11 @@
 const defaultResponse = {
   /**
-   * Renders a successful JSON response with a list of data.
-   * @param {Array} datas - The list of data to be rendered.
-   * @returns {Object} The JSON response object with status and data.
-   */
-  renderDatas: (datas) => {
-    return {
-      status: 'success',
-      data: datas,
-    }
-  },
-
-  /**
    * Renders a successful JSON response with a single data.
    * If no data is provided, renders an error response with a message.
    * @param {Object} data - The data to be rendered.
    * @returns {Object} The JSON response object with status and data.
    */
-  renderData: (data) => {
+  show: (data) => {
     if (data) {
       return {
         status: 'success',
@@ -37,7 +25,7 @@ const defaultResponse = {
    * @param {Object} data - The data to be rendered.
    * @returns {Object} The JSON response object with status, data, and message.
    */
-  renderCreatedData: (data) => {
+  created: (data) => {
     return {
       status: 'success',
       data: data,
@@ -51,7 +39,7 @@ const defaultResponse = {
    * @param {Object} data - The data to be rendered.
    * @returns {Object} The JSON response object with status, data, and message.
    */
-  renderUpdatedData: (data) => {
+  updated: (data) => {
     return {
       status: 'success',
       data: data,
@@ -64,7 +52,7 @@ const defaultResponse = {
    * has been deleted successfully.
    * @returns {Object} The JSON response object with status and message.
    */
-  renderDeletedData: () => {
+  deleted: () => {
     return {
       status: 'success',
       message: 'Data deleted successfully',
@@ -76,7 +64,7 @@ const defaultResponse = {
    * @param {Error} error - The error object with a message.
    * @returns {Object} The JSON response object with status and message.
    */
-  renderError: (error) => {
+  error: (error) => {
     return {
       status: 'error',
       message: error.message,

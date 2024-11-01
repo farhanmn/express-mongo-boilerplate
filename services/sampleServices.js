@@ -4,7 +4,7 @@ import User from '#models/user.js'
 class sampleServices {
   static async getAll() {
     try {
-      const sample = await Sample.find()
+      const sample = await Sample.find().limit(5)
       return sample
     } catch (error) {
       throw new Error('Error fetching sample: ' + error.message)

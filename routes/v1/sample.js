@@ -1,5 +1,5 @@
 /**
- * Sample route with middleware for user verification
+ * Sample route
  */
 
 import app from 'express'

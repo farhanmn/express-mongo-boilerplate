@@ -13,7 +13,7 @@ describe('Testing Authentication Routes', () => {
 
   describe('Testing Sample Users', () => {
     it('Should success show user list', async () => {
-      let res = await request(app).post('/v1/sample/users')
+      let res = await request(app).get('/v1/sample/users')
 
       const body = res.body
       expect(res.status).toBe(200)

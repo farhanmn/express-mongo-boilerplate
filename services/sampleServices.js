@@ -10,6 +10,15 @@ class sampleServices {
     }
   }
 
+  static async getByPurchaseMethod(purchaseMethod) {
+    try {
+      const sample = await Model.Sample.find({ purchaseMethod }).limit(5)
+      return sample
+    } catch (error) {
+      throw new Error('Error fetching sample: ' + error.message)
+    }
+  }
+
   static async getUsers() {
     try {
       const users = await Model.User.find()

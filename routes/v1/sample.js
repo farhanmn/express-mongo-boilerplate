@@ -13,6 +13,11 @@ import sampleController from '#controllers/sampleController.js'
 
 router.get('/', sampleController.getAll)
 
+router.get(
+  '/purchaseMethod/:purchaseMethod',
+  sampleController.getByPurchaseMethod
+)
+
 router.get('/users', sampleController.getUsers)
 
 router.post('/users', sampleController.createUser)

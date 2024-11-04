@@ -3,6 +3,10 @@ import mongoose from 'mongoose'
 const connectDB = (url) => {
   mongoose.set('strictQuery', true)
 
+  if (process.env.NODE_ENV == 'development') {
+    mongoose.set('debug', true)
+  }
+
   mongoose
     .connect(url)
     .then(() => console.log('MongoDB connected'))

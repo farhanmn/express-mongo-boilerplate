@@ -24,7 +24,7 @@ const SampleSchema = new mongoose.Schema(
     purchaseMethod: {
       type: String,
       default: 'Online',
-      enum: ['Online', 'Phone', 'In Store'],
+      enum: ['Online', 'Phone', 'In store'],
     },
     created_at: {
       type: Date,

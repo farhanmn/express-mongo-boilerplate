@@ -20,6 +20,23 @@ const getAll = async (req, res) => {
   }
 }
 
+const getByPurchaseMethod = async (req, res) => {
+  try {
+    const getByPurchaseMethod = await sampleServices.getByPurchaseMethod(
+      req.params.purchaseMethod
+    )
+    return res.status(SC.OK).json(response.show(getByPurchaseMethod))
+  } catch (e) {
+    console.log(e)
+    const { stCode, message } = errorFormat(e)
+    return res.status(stCode).json(
+      response.error({
+        message,
+      })
+    )
+  }
+}
+
 const getUsers = async (req, res) => {
   try {
     const getAll = await sampleServices.getUsers()
@@ -50,4 +67,4 @@ const createUser = async (req, res) => {
   }
 }
 
-export default { getAll, getUsers, createUser }
+export default { getAll, getByPurchaseMethod, getUsers, createUser }

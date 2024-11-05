@@ -1,4 +1,5 @@
 import mongoose from 'mongoose'
+import moment from 'moment'
 
 const SampleSchema = new mongoose.Schema(
   {
@@ -52,6 +53,21 @@ SampleSchema.pre('save', async function (next) {
     next(err)
   }
 })
+
+const formatDate = (date, format = 'YYYY-MM-DD HH:mm:ss') => {
+  return moment(date).format(format)
+}
+
+SampleSchema.methods.toJSON = function () {
+  const { _id, ...sample } = this.toObject()
+
+  sample.saleDate = formatDate(sample.saleDate)
+  sample.created_at = formatDate(sample.created_at)
+  sample.updated_at = formatDate(sample.updated_at)
+
+  sample.id = _id
+  return sample
+}
 
 const sampleModel = mongoose.model('Sample', SampleSchema)
 export default sampleModel

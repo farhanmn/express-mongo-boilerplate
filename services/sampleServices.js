@@ -3,6 +3,12 @@ import Model from '#models/index.js'
 class sampleServices {
   static async getAll() {
     try {
+      const newModels = new Model.Sample({
+        storeLocation: 'New York',
+        couponUsed: true,
+      })
+
+      console.log(typeof newModels)
       const sample = await Model.Sample.find().limit(5)
       return sample
     } catch (error) {

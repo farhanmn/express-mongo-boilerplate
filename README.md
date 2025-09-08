@@ -7,7 +7,7 @@ An Express Boilerplate with Javascript ES6 (module) style and MongoDB
 Clone this express-mongo-boilerplate with git
 
 ```bash
-  git clone https://github.com/farhannjb/express-mongo-boilerplate
+  git clone https://github.com/farhanmn/express-mongo-boilerplate
   cd express-mongo-boilerplate
   ## rename .env.development to .env
   ## adjust the value inside as you needed
@@ -83,4 +83,4 @@ To run this project, you will need to add the following environment variables to
 
 ## Authors
 
-- [@farhannjb](https://github.com/farhannjb)
+- [@farhanmn](https://github.com/farhanmn)
